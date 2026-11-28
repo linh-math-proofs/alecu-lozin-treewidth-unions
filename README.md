@@ -1,6 +1,6 @@
 # A Lower Bound $k \ge 3$ on Tree–Caterpillar Gluing Treewidth
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24618559.svg)](https://doi.org/10.5281/zenodo.24618559)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24618806.svg)](https://doi.org/10.5281/zenodo.24618806)
 
 
 **Author:** Linh V. H. Le  
