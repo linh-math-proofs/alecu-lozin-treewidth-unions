@@ -4,14 +4,14 @@
 
 
 **Author:** Linh V. H. Le  
-**Informal Exposition (AI-Generated):** [`NOTE.md`](NOTE.md)  
+**Informal Exposition (AI-Generated):** [`NOTE.pdf` / `NOTE.md`](NOTE.md)  
 **Lean 4 Problem Statement (<60 lines):** [`AlecuLozin/Statement.lean`](AlecuLozin/Statement.lean)  
 **Lean 4 Proof:** [`AlecuLozin/Proof.lean`](AlecuLozin/Proof.lean) (`leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`)  
 **Exact $h = 13$ Threshold Script:** [`scripts/verify_h13_threshold.py`](scripts/verify_h13_threshold.py)
 
 ## Overview
 
-> **Author & AI Disclosure:** The author has no mathematics background. Both the mathematical proof search and the informal exposition (`NOTE.md`) were generated entirely by AI agents and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
+> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the informal exposition (`NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
 
 This repository contains a mathematical note (`NOTE.md`), an exact threshold script, and a machine-checked Lean 4 formalization studying Section 5, Question 1 of B. Alecu, V. Lozin, D. A. Quiroz, R. Rabinovich, I. Razgon, and V. Zamaraev, *"The treewidth and pathwidth of graph unions"*, *SIAM Journal on Discrete Mathematics* **38**(1) (2024), 261–276 (`doi:10.1137/22M1524047`, preprint `arXiv:2202.07752v2`):
 
