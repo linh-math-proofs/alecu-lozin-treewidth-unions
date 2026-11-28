@@ -33,7 +33,7 @@ python3 scripts/verify_h13_threshold.py
 
 ## Methodology
 
-Developed using an AI-assisted mathematical search and verification workflow (Claude and Gemini) directed and verified by the author.
+Generated using AI tools (Claude and Gemini) and formally verified by the Lean 4 kernel (`leanchecker`).
 
 ## License
 
