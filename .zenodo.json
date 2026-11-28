@@ -1,0 +1,20 @@
+{
+  "title": "A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth (Resolving Question 1 of arXiv:2202.07752v2, with Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Self-contained mathematical proof, exact h <= 13 threshold verification script, and Lean 4.33.1 (Mathlib) formalization answering Question 1 of arXiv:2202.07752v2 negatively and establishing k >= 3 (3 <= k <= 5 open) for Section 5, Question 1 of B. Alecu, V. Lozin, D. A. Quiroz, R. Rabinovich, I. Razgon, and V. Zamaraev, 'The treewidth and pathwidth of graph unions', SIAM Journal on Discrete Mathematics 38(1) (2024), 261-276.",
+  "creators": [
+    {
+      "name": "Le, Linh V. H."
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "treewidth",
+    "graph unions",
+    "caterpillars",
+    "double stars",
+    "graph minors",
+    "Lean 4",
+    "formalized mathematics"
+  ]
+}
