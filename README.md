@@ -12,7 +12,6 @@
 
 ## Overview
 
-> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the exposition (`NOTE.pdf` / `NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
 
 This repository contains a mathematical note (`NOTE.md`), an exact threshold script, and a machine-checked Lean 4 formalization studying Section 5, Question 1 of B. Alecu, V. Lozin, D. A. Quiroz, R. Rabinovich, I. Razgon, and V. Zamaraev, *"The treewidth and pathwidth of graph unions"*, *SIAM Journal on Discrete Mathematics* **38**(1) (2024), 261–276 (`doi:10.1137/22M1524047`, preprint `arXiv:2202.07752v2`):
 
@@ -31,8 +30,6 @@ lake build
 lake env leanchecker AlecuLozin
 python3 scripts/verify_h13_threshold.py
 ```
-
-## Methodology
 
 
 ## License
