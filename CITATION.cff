@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "In the preprint version (arXiv:2202.07752v2, Section 5, Question 1) of The treewidth and pathwidth of graph unions, Alecu, Lozin, Quiroz, Rabinovich, Razgon, and Zamaraev asked whether every tree and caterpillar on n vertices can be glued to a graph of treewidth at most 2, and in the published journal version (SIAM J. Discrete Math. 38(1), 2024, 261-276, Section 5, Question 1) generalized the question to ask for the least k <= 5 such that every tree and caterpillar glue to a graph of treewidth at most k. We show that while every double star glues with the perfect binary tree T_2(2^h - 1) to treewidth at most 2 for all h <= 12 (n <= 4,095), a signed-subtree sparsity obstruction appears at h = 13 (n = 8,191, smallest unglueable double star C(2,709, 5,480)), and asymptotically 1 - o(1) of double stars fail as h -> infinity. This answers Question 1 of arXiv:2202.07752v2 in the negative and establishes k >= 3 (3 <= k <= 5 open) for Question 1 of SIAM J. Discrete Math. (2024)."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.24618805"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24618805"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "treewidth"
+  - "graph unions"
+  - "caterpillars"
+  - "double stars"
+  - "graph minors"
+  - "perfect binary trees"
+references:
+  - type: article
+    title: "The treewidth and pathwidth of graph unions"
+    authors:
+      - given-names: "Bogdan"
+        family-names: "Alecu"
+      - given-names: "Vadim"
+        family-names: "Lozin"
+      - given-names: "Daniel A."
+        family-names: "Quiroz"
+      - given-names: "Roman"
+        family-names: "Rabinovich"
+      - given-names: "Igor"
+        family-names: "Razgon"
+      - given-names: "Viktor"
+        family-names: "Zamaraev"
+    year: 2022
+    identifiers:
+      - type: other
+        value: "arXiv:2202.07752"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2202.07752"

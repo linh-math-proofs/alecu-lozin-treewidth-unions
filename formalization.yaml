@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth"
+  description: "In the preprint version (arXiv:2202.07752v2, Section 5, Question 1) of The treewidth and pathwidth of graph unions, Alecu, Lozin, Quiroz, Rabinovich, Razgon, and Zamaraev asked whether every tree and caterpillar on n vertices can be glued to a graph of treewidth at most 2, and in the published journal version (SIAM J. Discrete Math. 38(1), 2024, 261-276, Section 5, Question 1) generalized the question to ask for the least k <= 5 such that every tree and caterpillar glue to a graph of treewidth at most k. We show that while every double star glues with the perfect binary tree T_2(2^h - 1) to treewidth at most 2 for all h <= 12 (n <= 4,095), a signed-subtree sparsity obstruction appears at h = 13 (n = 8,191, smallest unglueable double star C(2,709, 5,480)), and asymptotically 1 - o(1) of double stars fail as h -> infinity. This answers Question 1 of arXiv:2202.07752v2 in the negative and establishes k >= 3 (3 <= k <= 5 open) for Question 1 of SIAM J. Discrete Math. (2024)."
+  authors:
+    - "Linh V. H. Le"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Linh V. H. Le"
+
+classification:
+  arxiv: ["math.CO", "cs.DM"]
+  msc2020: ["05C83", "05C05", "05C75"]
+
+sources:
+  - title: "A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth"
+    authors:
+      - "Linh V. H. Le"
+    id: "url:https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions"
+    type: "original-proof"
+    location: "https://github.com/linh-math-proofs/alecu-lozin-treewidth-unions/blob/main/NOTE.pdf"
+    relationship: "other"
+    note: "Accompanying self-contained mathematical note NOTE.pdf at repository root."
+    license: "Apache-2.0"
+  - title: "The treewidth and pathwidth of graph unions"
+    authors:
+      - "Bogdan Alecu"
+      - "Vadim Lozin"
+      - "Daniel A. Quiroz"
+      - "Roman Rabinovich"
+      - "Igor Razgon"
+      - "Viktor Zamaraev"
+    id: "arxiv:2202.07752"
+    type: "paper"
+    location: "https://arxiv.org/abs/2202.07752"
+    relationship: "background"
+    note: "Preprint arXiv:2202.07752v2, Section 5, Question 1 asks whether it is always possible to glue a tree and a caterpillar to a graph of treewidth at most 2; published SIAM J. Discrete Math. 38(1) (2024), 261-276, Section 5, Question 1 generalizes this to ask for the least k <= 5. Proving ¬ AlecuLozinQuestion1 resolves the preprint question negatively and establishes k >= 3 for the published question."
+    license: "unknown"
+
+related_formalizations: []
+
+status:
+  scope: "Proves ¬ AlecuLozin.AlecuLozinQuestion1 (Theorem 1 at h = 400, n = 2^400 - 1): there exist an n-vertex tree T (the perfect binary tree T_2(2^h - 1)) and an n-vertex caterpillar C (a double star C(a, n - 2 - a)) such that for every permutation φ in S_n, the gluing T ∪_φ C does not admit a tree decomposition of width at most 2. Verified using only standard Lean axioms (propext, Quot.sound, Classical.choice)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini (Google DeepMind)"
+        - "Claude (Anthropic)"
+      framework: "AI-assisted theorem proving and Lean 4 formalization"
+      tool_setup: "AI-assisted proof search, computational verification, and Lean 4 formalization verified with lake build, leanchecker, and Comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Linux workstation"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: "AI-assisted mathematical proof search, computational verification, and Lean 4 formalization verified with lake build, leanchecker, and Comparator (--paranoid) using only standard axioms."
+
+fidelity:
+  divergences: "None; Challenge.lean formalizes verbatim Section 5, Question 1 of arXiv:2202.07752v2 (and hence establishes k >= 3 for Section 5, Question 1 of SIAM J. Discrete Math. 38(1), 2024). The sharp finite threshold at h = 13 (n = 8,191, Proposition 2) is established in NOTE.md and scripts/verify_h13_threshold.py."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Linh V. H. Le"
+  notes: "Audited against the source problem statement and checked by Comparator."
+
+alignment:
+  namespace: "AlecuLozin"
+  statements:
+    - source: "A Lower Bound k >= 3 on Tree-Caterpillar Gluing Treewidth"
+      lean: "AlecuLozin.alecu_lozin_question_1_false"
+      module: "Challenge"
+      status: "proved"
+      note: "Mechanically checked in Lean 4 via Comparator."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

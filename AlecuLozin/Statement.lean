@@ -1,21 +1,16 @@
-import Mathlib
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Data.Finset.Card
+public import Mathlib.GroupTheory.Perm.Basic
 
 /-!
 # Gluing a Tree and a Caterpillar to Treewidth at Most 2 (`arXiv:2202.07752v2`, Question 1)
 
-Source: Bogdan Alecu, Vadim Lozin, Daniel A. Quiroz, Roman Rabinovich, Igor Razgon, and
-Viktor Zamaraev, "The treewidth and pathwidth of graph unions", preprint `arXiv:2202.07752v2`,
-Section 5, Question 1 (lines 1362–1364):
-
-> **Question 1.** Is it always possible to glue a tree and a caterpillar to a graph of
-> treewidth at most 2?
-
-In the published journal version (*SIAM Journal on Discrete Mathematics* 38(1) (2024), 261–276,
-`doi:10.1137/22M1524047`, Section 5, p. 275), Question 1 was generalized to ask for the least `k`
-(`k ≤ 5`) such that every tree and caterpillar glue to treewidth at most `k`. Proving
-`¬ AlecuLozinQuestion1` answers `arXiv:2202.07752v2` Question 1 negatively and establishes `k ≥ 3`
-(`3 ≤ k ≤ 5` open) for the published *SIAM J. Discrete Math.* Question 1.
+Shared definitions matching `Challenge.lean`.
 -/
+
+@[expose] public section
 
 namespace AlecuLozin
 
@@ -56,3 +51,5 @@ def AlecuLozinQuestion1 : Prop :=
       ∃ φ : Equiv.Perm (Fin n), HasTreewidthLeTwo (gluing T C φ)
 
 end AlecuLozin
+
+end

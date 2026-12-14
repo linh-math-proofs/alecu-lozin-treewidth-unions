@@ -1,4 +1,7 @@
-import AlecuLozin.Statement
+module
+
+public import AlecuLozin.Statement
+import Mathlib
 
 namespace AlecuLozin
 
@@ -1380,7 +1383,7 @@ private theorem not_question1_of_height {h : ℕ} (hh3 : 3 ≤ h)
 /-- Negative resolution of Alecu et al. (2024), Section 5, Question 1:
 it is NOT always possible to glue an `n`-vertex tree and an `n`-vertex caterpillar to a graph
 of treewidth at most `2` (already failing when `T` is a perfect binary tree and `C` is a double star). -/
-theorem alecu_lozin_question_1_false : ¬ AlecuLozinQuestion1 := by
+public theorem alecu_lozin_question_1_false : ¬ AlecuLozinQuestion1 := by
   apply not_question1_of_height (h := 400) (by decide)
   have h1200_le : 3 * 400 ≤ 2 ^ 11 := by decide
   have hpow36 : (3 * 400) ^ 36 ≤ (2 ^ 11) ^ 36 := Nat.pow_le_pow_left h1200_le 36
